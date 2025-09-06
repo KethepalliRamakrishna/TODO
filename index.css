@@ -1,0 +1,17 @@
+body{
+    font-family: sans-serif;
+    margin: 0 50px;
+    background-color:gainsboro;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    display: flex;
+    gap: 50px;
+}
+#posts{
+    width: 400px;
+}
